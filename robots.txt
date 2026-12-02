@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://osp.podklasztorze.pl/sitemap.xml
